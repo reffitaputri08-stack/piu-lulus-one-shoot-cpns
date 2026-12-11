@@ -1,6 +1,6 @@
 // Ubah URL di bawah ini dengan tautan sumber belajar yang kamu kumpulkan.
 const resourceLinks = {
-  tiu: "", twk: "", tkp: "", tryout: "",
+  tiu: "", twk: "", tkp: "", tryout: "https://academy.asnpath.id/",
   kehutanan: "", penyuluhan: "", regulasi: "", video: ""
 };
 
