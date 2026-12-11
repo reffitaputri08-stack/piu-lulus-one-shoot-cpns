@@ -1,4 +1,4 @@
-# PIU YUK BISA YUK — CPNS Kemenhut Prep
+# Rimba Biru — CPNS Kemenhut Prep
 
 Website statis untuk menghimpun materi dan tautan persiapan CPNS Kementerian Kehutanan, dengan fokus:
 - Pengendali Ekosistem Hutan (PEH) Ahli Pertama
@@ -58,3 +58,18 @@ rimba-biru-cpns/
 - https://www.menlhk.go.id/
 - https://jdih.menlhk.go.id/
 - https://www.bkn.go.id/
+
+
+## Menambahkan banyak tautan dalam satu kategori
+
+Buka `script.js`, lalu cari bagian `const resourceLinks`. Setiap kategori berisi daftar objek dengan tiga properti: `title`, `description`, dan `url`. Kamu dapat menambahkan sumber sebanyak yang diperlukan dengan menyalin pola berikut ke dalam array kategori yang sesuai:
+
+```js
+{
+  title: "Nama platform atau materi",
+  description: "Keterangan singkat tentang sumber ini.",
+  url: "https://alamat-sumber.com"
+}
+```
+
+Pisahkan setiap objek dengan koma. Contohnya, kategori `tryout` dapat berisi banyak website tryout sekaligus. Setelah mengedit, klik **Commit changes** di GitHub. Halaman kategori akan menampilkan daftar tautan, kolom pencarian, dan penanda untuk tautan yang belum diisi.

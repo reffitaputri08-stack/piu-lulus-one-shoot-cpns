@@ -79,7 +79,7 @@
     </section>
 
     <section class="section" id="skd">
-      <div class="section-heading"><div><span class="eyebrow">04 / PRACTICE LAB</span><h2>Bank soal & ruang latihan</h2></div><p>Isi tautan milikmu di file <code>script.js</code>. Kartu di bawah sudah disiapkan sebagai kategori.</p></div>
+      <div class="section-heading"><div><span class="eyebrow">04 / PRACTICE LAB</span><h2>Bank soal & ruang latihan</h2></div><p>Setiap kategori dapat menyimpan banyak sumber belajar. Pilih kategori untuk melihat koleksi tautannya.</p></div>
       <div class="resource-grid">
         <a class="resource-card" href="#" data-link="tiu"><span class="resource-icon">∑</span><span class="resource-type">SKD</span><h3>TIU</h3><p>Verbal, numerik, figural, dan penalaran.</p><span class="resource-cta">Buka koleksi ↗</span></a>
         <a class="resource-card" href="#" data-link="twk"><span class="resource-icon">⚑</span><span class="resource-type">SKD</span><h3>TWK</h3><p>Nasionalisme, integritas, bela negara, dan pilar negara.</p><span class="resource-cta">Buka koleksi ↗</span></a>
@@ -128,6 +128,13 @@
       <div class="source-note"><b>Dokumen kerja yang menjadi dasar dashboard</b><p>Analisis Prioritas Formasi CPNS Kemenhut 2026 (9 Desember 2026) dan Pengumuman Pengadaan CPNS Kementerian Kehutanan TA 2026, Nomor PG.2/MENHUT-SETJEN/ROSDM/PEG.02/11/2026. Simpan PDF asli di folder <code>docs/</code> repository agar mudah dibuka.</p></div>
     </section>
   </main>
+
+  <dialog class="resource-dialog" id="resourceDialog" aria-labelledby="resourceDialogTitle">
+    <div class="resource-dialog-head"><div><span class="eyebrow">RESOURCE LIBRARY</span><h2 id="resourceDialogTitle">Koleksi sumber</h2></div><button class="dialog-close" type="button" data-close-resources aria-label="Tutup">×</button></div>
+    <input class="resource-search" id="resourceSearch" type="search" placeholder="Cari judul atau deskripsi sumber..." aria-label="Cari sumber belajar">
+    <div class="resource-dialog-list" id="resourceDialogList"></div>
+    <p class="resource-dialog-note">Tautan yang belum diisi akan ditandai. Tambahkan atau ubah sumber melalui <code>resourceLinks</code> di <code>script.js</code>.</p>
+  </dialog>
 
   <footer><div class="footer-brand">RIMBABIRU <span>✳</span></div><p>Personal knowledge base · CPNS Kementerian Kehutanan · 2026</p><small>Konten analisis bukan pengumuman resmi. Selalu cocokkan persyaratan dan jadwal dengan kanal instansi/BKN.</small></footer>
   <script src="script.js"></script>
