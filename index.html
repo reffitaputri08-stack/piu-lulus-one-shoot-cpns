@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Dashboard pribadi persiapan CPNS Kementerian Kehutanan — PEH dan Penyuluh Kehutanan." />
+  <title>Rimba Biru — CPNS Kemenhut Prep</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="ocean-glow glow-one"></div><div class="ocean-glow glow-two"></div>
+  <header class="topbar">
+    <a class="brand" href="#home"><span class="brand-mark">✳</span><span>RIMBA<span class="brand-light">BIRU</span><small>CPNS KEMENHUT PREP</small></span></a>
+    <button class="menu-toggle" id="menuToggle" aria-label="Buka navigasi">☰</button>
+    <nav id="mainNav">
+      <a href="#peta">Peta Belajar</a><a href="#jabatan">Jabatan</a><a href="#prioritas">Prioritas</a>
+      <a href="#skd">Bank Soal</a><a href="#administrasi">Administrasi</a><a href="#referensi">Referensi</a>
+    </nav>
+  </header>
+
+  <main id="home">
+    <section class="hero">
+      <div class="hero-copy">
+        <div class="eyebrow"><span class="pulse"></span> PERSONAL STUDY COMMAND CENTER</div>
+        <h1>Menjelajah peluang,<br><em>menjaga rimba.</em></h1>
+        <p class="hero-lead">Pusat informasi dan persiapan seleksi CPNS Kementerian Kehutanan, dengan fokus pada jabatan <b>Pengendali Ekosistem Hutan (PEH)</b> dan <b>Penyuluh Kehutanan</b>.</p>
+        <div class="hero-actions"><a class="btn primary" href="#peta">Mulai persiapan <span>↗</span></a><a class="btn ghost" href="#prioritas">Lihat prioritas formasi</a></div>
+        <div class="hero-note">✦ Dibangun untuk perjalanan dari fresh graduate kehutanan menuju ASN.</div>
+      </div>
+      <div class="hero-art" aria-label="Ilustrasi ombak dan hutan">
+        <div class="orbit orbit-a"></div><div class="orbit orbit-b"></div>
+        <div class="moon"></div><div class="mountain mountain-back"></div><div class="mountain mountain-front"></div>
+        <div class="wave wave-a"></div><div class="wave wave-b"></div>
+        <div class="tree tree-a">♠</div><div class="tree tree-b">♠</div><div class="art-label">FOREST × OCEAN<br><span>FIELD NOTES / 2026</span></div>
+      </div>
+    </section>
+
+    <section class="stats-grid" aria-label="Ringkasan data">
+      <article class="stat-card"><span class="stat-icon">⌁</span><div class="stat-number">58</div><div class="stat-label">Formasi dalam shortlist</div><small>24 PEH · 30 Penyuluh · 4 lainnya</small></article>
+      <article class="stat-card"><span class="stat-icon">◉</span><div class="stat-number">148</div><div class="stat-label">Total kuota shortlist</div><small>Penjumlahan kuota, bukan kompetisi gabungan</small></article>
+      <article class="stat-card"><span class="stat-icon">✺</span><div class="stat-number">2</div><div class="stat-label">Rumpun fokus</div><small>PEH & Penyuluh Kehutanan</small></article>
+      <article class="stat-card"><span class="stat-icon">⌖</span><div class="stat-number">5</div><div class="stat-label">Prioritas awal</div><small>Perlu verifikasi sebelum menentukan pilihan</small></article>
+    </section>
+
+    <section class="section" id="peta">
+      <div class="section-heading"><div><span class="eyebrow">01 / ROADMAP</span><h2>Peta persiapan</h2></div><p>Alur belajar yang tertata. Tandai setiap tahapan saat sudah kamu selesaikan.</p></div>
+      <div class="roadmap" id="roadmap">
+        <label class="road-step"><input type="checkbox"><span class="step-no">01</span><span><b>Validasi administrasi</b><small>Cek prodi, IPK, akreditasi, usia, dan dokumen.</small></span><span class="step-arrow">↗</span></label>
+        <label class="road-step"><input type="checkbox"><span class="step-no">02</span><span><b>Pahami jabatan dan unit</b><small>Pelajari tugas PEH dan Penyuluh sesuai unit formasi.</small></span><span class="step-arrow">↗</span></label>
+        <label class="road-step"><input type="checkbox"><span class="step-no">03</span><span><b>Bangun fondasi SKD</b><small>Latihan TWK, TIU, dan TKP secara konsisten.</small></span><span class="step-arrow">↗</span></label>
+        <label class="road-step"><input type="checkbox"><span class="step-no">04</span><span><b>Dalami substansi kehutanan</b><small>Konservasi, ekologi, penyuluhan, dan regulasi.</small></span><span class="step-arrow">↗</span></label>
+        <label class="road-step"><input type="checkbox"><span class="step-no">05</span><span><b>Simulasi dan evaluasi</b><small>Tryout berkala, catat skor, telaah kesalahan.</small></span><span class="step-arrow">↗</span></label>
+      </div>
+      <div class="progress-wrap"><div class="progress-meta"><span>Progress persiapan</span><b id="progressText">0% selesai</b></div><div class="progress-track"><div id="progressBar"></div></div></div>
+    </section>
+
+    <section class="section" id="jabatan">
+      <div class="section-heading"><div><span class="eyebrow">02 / CAREER TRACK</span><h2>Dua jalur kehutanan</h2></div><p>Pilih berdasarkan karakter pekerjaan, bukan hanya nama jabatan atau jumlah kuota.</p></div>
+      <div class="two-cards">
+        <article class="role-card role-peh"><div class="role-top"><span class="role-symbol">♧</span><span class="tag">JALUR TEKNIS-EKOLOGI</span></div><h3>Pengendali Ekosistem Hutan</h3><p class="role-sub">PEH Ahli Pertama · Golongan III/a</p><p>Pengendalian ekosistem hutan melalui penyiapan, pelaksanaan, pengembangan, pemantauan, dan evaluasi kegiatan.</p><div class="role-list"><b>Ruang lingkup yang perlu dipelajari</b><ul><li>Konservasi keanekaragaman hayati dan ekosistem</li><li>Inventarisasi, pemantauan, dan evaluasi</li><li>Rehabilitasi, DAS, mangrove, dan restorasi</li><li>Jasa lingkungan: air, energi, karbon, wisata alam</li><li>Planologi, tata kelola, dan pemanfaatan hutan</li></ul></div><div class="fit-note"><b>Relevansi latar pendidikan</b><span>Kuat pada ekologi, konservasi, inventarisasi, dan pengelolaan sumber daya alam.</span></div></article>
+        <article class="role-card role-penyuluh"><div class="role-top"><span class="role-symbol">❋</span><span class="tag">JALUR SOSIAL-EKOLOGI</span></div><h3>Penyuluh Kehutanan</h3><p class="role-sub">Penyuluh Kehutanan Ahli Pertama · Golongan III/a</p><p>Penyuluhan dan pendampingan agar masyarakat tahu, mau, dan mampu mengelola usaha kehutanan serta berpartisipasi dalam pelestarian hutan.</p><div class="role-list"><b>Ruang lingkup yang perlu dipelajari</b><ul><li>Metode penyuluhan dan komunikasi partisipatif</li><li>Perhutanan sosial dan penguatan kelembagaan</li><li>Pemberdayaan, pendampingan, dan usaha masyarakat</li><li>Konservasi kawasan dan edukasi lingkungan</li><li>Mitigasi konflik dan sensitivitas sosial-budaya</li></ul></div><div class="fit-note"><b>Relevansi pengalaman</b><span>Selaras dengan pengalaman enumerasi, wawancara, fasilitasi, dan kerja sosial-ekologi.</span></div></article>
+      </div>
+      <div class="info-banner"><span>ⓘ</span><p><b>Catatan nomenklatur:</b> kecocokan program studi S1 Konservasi Sumberdaya Hutan dan Ekowisata disebut dalam analisis untuk kedua jabatan ahli pertama. Namun, kelayakan tetap harus dicek pada lampiran kualifikasi <u>setiap formasi spesifik</u>.</p></div>
+    </section>
+
+    <section class="section" id="prioritas">
+      <div class="section-heading"><div><span class="eyebrow">03 / SHORTLIST</span><h2>Lima prioritas formasi</h2></div><p>Urutan rekomendasi strategis dari dokumen analisis, bukan prediksi kelulusan.</p></div>
+      <div class="priority-list">
+        <article class="priority-item"><div class="rank">01</div><div class="priority-main"><span class="tag green">PENYULUH KEHUTANAN</span><h3>Balai TN Ujung Kulon — SPTN Wilayah III</h3><p>Relevan dengan konservasi dan masyarakat; paling dekat secara geografis dengan basis Pandeglang.</p><small>Kuota shortlist: 2 · Risiko: titik tugas/resor dapat tersebar dan memerlukan mobilitas lapangan.</small></div><span class="priority-mark">✦</span></article>
+        <article class="priority-item"><div class="rank">02</div><div class="priority-main"><span class="tag green">PENYULUH KEHUTANAN</span><h3>Balai TN Gunung Halimun-Salak — SPTN Wilayah I</h3><p>Masih dalam kawasan Banten/Jawa Barat; relevan untuk pendampingan masyarakat dan konservasi kawasan.</p><small>Kuota shortlist: 2 · Risiko: pastikan alamat kantor SPTN dan titik kerja aktual.</small></div><span class="priority-mark">✦</span></article>
+        <article class="priority-item"><div class="rank">03</div><div class="priority-main"><span class="tag blue">PEH</span><h3>Subdit Pemanfaatan Jasa Lingkungan Air, Energi, dan Karbon</h3><p>Kombinasi kehutanan, jasa ekosistem, karbon, dan isu lingkungan strategis.</p><small>Kuota shortlist: 5 · Risiko: lokasi unit pusat dan porsi kerja analitis/administratif perlu dikonfirmasi.</small></div><span class="priority-mark">✦</span></article>
+        <article class="priority-item"><div class="rank">04</div><div class="priority-main"><span class="tag blue">PEH</span><h3>Subdit Pemanfaatan Jasa Lingkungan Wisata Alam</h3><p>Menggabungkan konservasi sumber daya hutan, ekowisata, dan pemanfaatan berkelanjutan.</p><small>Kuota shortlist: 5 · Risiko: perlu memahami regulasi, kemitraan, dan aspek ekonomi wisata alam.</small></div><span class="priority-mark">✦</span></article>
+        <article class="priority-item"><div class="rank">05</div><div class="priority-main"><span class="tag blue">PEH</span><h3>Subdit Bina Areal Preservasi</h3><p>Bersinggungan dengan pemulihan dan pemeliharaan fungsi ekosistem.</p><small>Kuota shortlist: 5 · Risiko: pastikan kecocokan kualifikasi dan karakter teknis unit pusat.</small></div><span class="priority-mark">✦</span></article>
+      </div>
+      <p class="micro-note">Kuota merupakan angka pada shortlist pribadi. Bukan jumlah pesaing dan tidak dapat digunakan sebagai probabilitas kelulusan.</p>
+    </section>
+
+    <section class="section" id="skd">
+      <div class="section-heading"><div><span class="eyebrow">04 / PRACTICE LAB</span><h2>Bank soal & ruang latihan</h2></div><p>Isi tautan milikmu di file <code>script.js</code>. Kartu di bawah sudah disiapkan sebagai kategori.</p></div>
+      <div class="resource-grid">
+        <a class="resource-card" href="#" data-link="tiu"><span class="resource-icon">∑</span><span class="resource-type">SKD</span><h3>TIU</h3><p>Verbal, numerik, figural, dan penalaran.</p><span class="resource-cta">Buka koleksi ↗</span></a>
+        <a class="resource-card" href="#" data-link="twk"><span class="resource-icon">⚑</span><span class="resource-type">SKD</span><h3>TWK</h3><p>Nasionalisme, integritas, bela negara, dan pilar negara.</p><span class="resource-cta">Buka koleksi ↗</span></a>
+        <a class="resource-card" href="#" data-link="tkp"><span class="resource-icon">◎</span><span class="resource-type">SKD</span><h3>TKP</h3><p>Pelayanan publik, jejaring kerja, sosial budaya, dan profesionalisme.</p><span class="resource-cta">Buka koleksi ↗</span></a>
+        <a class="resource-card" href="#" data-link="tryout"><span class="resource-icon">◷</span><span class="resource-type">SIMULASI</span><h3>Tryout / CAT</h3><p>Simulasi ujian, latihan berbatas waktu, dan evaluasi skor.</p><span class="resource-cta">Buka koleksi ↗</span></a>
+        <a class="resource-card" href="#" data-link="kehutanan"><span class="resource-icon">♧</span><span class="resource-type">SUBSTANSI</span><h3>Materi Kehutanan</h3><p>Konservasi, ekologi, silvikultur, DAS, dan perhutanan sosial.</p><span class="resource-cta">Buka koleksi ↗</span></a>
+        <a class="resource-card" href="#" data-link="penyuluhan"><span class="resource-icon">❋</span><span class="resource-type">SUBSTANSI</span><h3>Penyuluhan</h3><p>Metode, komunikasi, pemberdayaan, dan kelembagaan masyarakat.</p><span class="resource-cta">Buka koleksi ↗</span></a>
+        <a class="resource-card" href="#" data-link="regulasi"><span class="resource-icon">§</span><span class="resource-type">REGULASI</span><h3>Regulasi Kehutanan</h3><p>UU, PP, Permen, kebijakan konservasi, dan peraturan terkait.</p><span class="resource-cta">Buka koleksi ↗</span></a>
+        <a class="resource-card" href="#" data-link="video"><span class="resource-icon">▷</span><span class="resource-type">MULTIMEDIA</span><h3>Video & Kuliah</h3><p>Webinar, kuliah umum, kanal edukasi, dan diskusi.</p><span class="resource-cta">Buka koleksi ↗</span></a>
+      </div>
+    </section>
+
+    <section class="section" id="administrasi">
+      <div class="section-heading"><div><span class="eyebrow">05 / CHECKPOINT</span><h2>Checklist administrasi</h2></div><p>Jangan sampai persiapan substansi matang, tetapi ada dokumen penting yang terlewat.</p></div>
+      <div class="admin-layout">
+        <div class="check-panel">
+          <h3>Dokumen dan validasi</h3>
+          <label><input type="checkbox"> Nama program studi sama persis dengan ijazah dan lampiran formasi</label>
+          <label><input type="checkbox"> Jenjang pendidikan sesuai persyaratan</label>
+          <label><input type="checkbox"> IPK memenuhi batas minimum formasi</label>
+          <label><input type="checkbox"> Akreditasi prodi/perguruan tinggi sesuai ketentuan</label>
+          <label><input type="checkbox"> Usia memenuhi syarat pada tanggal pendaftaran</label>
+          <label><input type="checkbox"> Scan ijazah dan transkrip terbaca jelas</label>
+          <label><input type="checkbox"> Pasfoto, swafoto, dan dokumen pendukung siap</label>
+          <label><input type="checkbox"> Unit, wilayah kerja, dan lokasi penempatan sudah diverifikasi</label>
+          <label><input type="checkbox"> Pengumuman dan jadwal terbaru sudah diperiksa</label>
+        </div>
+        <aside class="salary-panel"><span class="eyebrow">INFO PENGHASILAN PENGUMUMAN</span><h3>Rentang indikatif jabatan ahli pertama</h3><div class="salary-row"><span>PEH Ahli Pertama</span><b>Rp2.785.700–8.500.000</b></div><div class="salary-row"><span>Penyuluh Ahli Pertama</span><b>Rp2.785.700–8.000.000</b></div><p>Rentang penghasilan dalam pengumuman mencakup komponen yang disebutkan instansi. Angka maksimum bukan gaji pokok atau jaminan take-home pay CPNS.</p><p class="warning">Verifikasi kelas jabatan, persentase tukin CPNS, tunjangan, uang makan, potongan, dan lokasi kerja aktual.</p></aside>
+      </div>
+    </section>
+
+    <section class="section" id="lokasi">
+      <div class="section-heading"><div><span class="eyebrow">06 / REALITY CHECK</span><h2>Hitung realitas penempatan</h2></div><p>Perbandingan kasar dalam dokumen analisis. Sesuaikan kembali dengan lokasi kantor dan titik tugas riil.</p></div>
+      <div class="cost-table-wrap"><table class="cost-table"><thead><tr><th>Komponen</th><th>Area Pandeglang / non-metropolitan</th><th>Jakarta</th></tr></thead><tbody><tr><td>Kos</td><td>Rp500.000–1.000.000</td><td>Rp1.500.000–2.500.000</td></tr><tr><td>Makan</td><td>Rp900.000–1.200.000</td><td>Rp1.200.000–1.800.000</td></tr><tr><td>Transportasi</td><td>Rp300.000–500.000</td><td>Rp400.000–700.000</td></tr><tr><td>Komunikasi/pribadi</td><td>Rp300.000–400.000</td><td>Rp400.000–500.000</td></tr><tr><td>Cadangan</td><td>Rp300.000–400.000</td><td>Rp400.000–500.000</td></tr><tr class="total-row"><td>Total indikatif</td><td>Rp2.300.000–3.500.000</td><td>Rp3.900.000–6.000.000</td></tr></tbody></table></div>
+      <p class="micro-note">Estimasi perencanaan, bukan survei harga resmi. Belum termasuk biaya pindah, perjalanan pulang jarak jauh, dan keadaan darurat. Penempatan lapangan TN dapat jauh dari kantor balai.</p>
+    </section>
+
+    <section class="section" id="referensi">
+      <div class="section-heading"><div><span class="eyebrow">07 / SOURCE LIBRARY</span><h2>Referensi utama</h2></div><p>Utamakan dokumen resmi. Tandai sumber yang masih perlu diperbarui.</p></div>
+      <div class="source-list">
+        <a href="https://sscasn.bkn.go.id/" target="_blank" rel="noopener"><span class="source-icon">↗</span><span><b>Portal SSCASN BKN</b><small>Pendaftaran dan informasi seleksi ASN.</small></span><span class="external">BKN ↗</span></a>
+        <a href="https://www.menlhk.go.id/" target="_blank" rel="noopener"><span class="source-icon">↗</span><span><b>Kementerian Kehutanan</b><small>Portal informasi dan publikasi kementerian.</small></span><span class="external">Resmi ↗</span></a>
+        <a href="https://jdih.menlhk.go.id/" target="_blank" rel="noopener"><span class="source-icon">§</span><span><b>JDIH Kementerian Kehutanan</b><small>Peraturan dan dokumen hukum bidang kehutanan.</small></span><span class="external">JDIH ↗</span></a>
+        <a href="https://www.bkn.go.id/" target="_blank" rel="noopener"><span class="source-icon">↗</span><span><b>Badan Kepegawaian Negara</b><small>Informasi kebijakan dan proses manajemen ASN.</small></span><span class="external">BKN ↗</span></a>
+      </div>
+      <div class="source-note"><b>Dokumen kerja yang menjadi dasar dashboard</b><p>Analisis Prioritas Formasi CPNS Kemenhut 2026 (9 Desember 2026) dan Pengumuman Pengadaan CPNS Kementerian Kehutanan TA 2026, Nomor PG.2/MENHUT-SETJEN/ROSDM/PEG.02/11/2026. Simpan PDF asli di folder <code>docs/</code> repository agar mudah dibuka.</p></div>
+    </section>
+  </main>
+
+  <footer><div class="footer-brand">RIMBABIRU <span>✳</span></div><p>Personal knowledge base · CPNS Kementerian Kehutanan · 2026</p><small>Konten analisis bukan pengumuman resmi. Selalu cocokkan persyaratan dan jadwal dengan kanal instansi/BKN.</small></footer>
+  <script src="script.js"></script>
+</body>
+</html>
