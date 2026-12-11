@@ -1,4 +1,4 @@
-# Rimba Biru — CPNS Kemenhut Prep
+# PIU YUK BISA YUK — CPNS Kemenhut Prep
 
 Website statis untuk menghimpun materi dan tautan persiapan CPNS Kementerian Kehutanan, dengan fokus:
 - Pengendali Ekosistem Hutan (PEH) Ahli Pertama
